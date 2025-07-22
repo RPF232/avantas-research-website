@@ -10,6 +10,12 @@ assets/Tools/*.xlsx
 assets/Tools/*.ipynb
 assets/pdfs/*.pdf
 
+# Ignore large images
+assets/img/blog/*.png
+assets/img/blog/*.jpg
+assets/img/blog/*.jpeg
+assets/img/blog/*.webp
+
 # Ignore system files
 .DS_Store
 *.log
