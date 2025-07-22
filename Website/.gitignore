@@ -2,4 +2,18 @@
 .env
 
 # Ignore node_modules
-node_modules 
+node_modules
+
+# Ignore large files that can be downloaded separately
+assets/Tools/*.pdf
+assets/Tools/*.xlsx
+assets/Tools/*.ipynb
+assets/pdfs/*.pdf
+
+# Ignore system files
+.DS_Store
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp 
