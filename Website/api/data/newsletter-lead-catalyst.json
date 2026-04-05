@@ -1,0 +1,38 @@
+{
+  "default": {
+    "title": "Editor’s pick: Oil and macro transmission",
+    "description": "Crude remains the fastest real-time read on supply anxiety in the Gulf: before CPI or payrolls revise the Fed path, energy often clears first. Strategy notes this quarter still treat geopolitical risk as a volatility channel into both inflation expectations and factor rotation.",
+    "marketImpact": "Energy, shipping, and defense sleeves can lead on headlines; duration and long-duration growth stay vulnerable if oil feeds core disinflation hopes.",
+    "links": [
+      { "label": "IEA — Oil Market Report", "url": "https://www.iea.org/reports/oil-market-report" },
+      { "label": "Federal Reserve — Monetary policy", "url": "https://www.federalreserve.gov/monetarypolicy.htm" }
+    ]
+  },
+  "2026-03-28": {
+    "title": "Editor’s pick: Hormuz risk and the oil bid",
+    "description": "With Middle East tensions on the front page, Brent and energy equities have repriced a geopolitical premium ahead of hard data. The open question for allocators is how much spare capacity and inventories can absorb before central banks must react to headline CPI.",
+    "marketImpact": "Tactical tilts toward energy and shipping can persist while diplomacy is uncertain; fade the oil move only when physical balances or OPEC reaction confirm excess supply.",
+    "links": [
+      { "label": "IEA — Oil Market Report", "url": "https://www.iea.org/reports/oil-market-report" },
+      { "label": "Reuters — Middle East", "url": "https://www.reuters.com/world/middle-east/" }
+    ]
+  },
+  "2026-03-29": {
+    "title": "Editor’s pick: Hormuz risk and the oil bid",
+    "description": "With Middle East tensions on the front page, Brent and energy equities have repriced a geopolitical premium ahead of hard data. The open question for allocators is how much spare capacity and inventories can absorb before central banks must react to headline CPI.",
+    "marketImpact": "Tactical tilts toward energy and shipping can persist while diplomacy is uncertain; fade the oil move only when physical balances or OPEC reaction confirm excess supply.",
+    "links": [
+      { "label": "IEA — Oil Market Report", "url": "https://www.iea.org/reports/oil-market-report" },
+      { "label": "Reuters — Middle East", "url": "https://www.reuters.com/world/middle-east/" }
+    ]
+  },
+  "2026-04-05": {
+    "title": "Editor’s pick: Hormuz, backwardation, and the Fed",
+    "description": "Early April 2026 combines acute Gulf transit risk with extreme near‑term oil backwardation and a Federal Reserve that is on hold while headline inflation may reaccelerate on energy. Strategy tilts should stress physical oil indicators and CPI passthrough before assuming a quick return to disinflation trades.",
+    "marketImpact": "Energy, shipping, and gold can stay bid on headlines; fade duration and crowded growth only when inventories and Fed guidance confirm the shock is fading.",
+    "links": [
+      { "label": "Reuters — Energy / Hormuz", "url": "https://www.reuters.com/business/energy/" },
+      { "label": "Federal Reserve — April 2026", "url": "https://www.federalreserve.gov/newsevents/2026-04.htm" }
+    ]
+  }
+}

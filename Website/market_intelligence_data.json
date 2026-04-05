@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "category": "Geopolitics",
+      "headline": "Gulf tensions keep oil and freight in focus",
+      "summary": "Military headlines around the Strait of Hormuz and regional strikes have repriced crude and shipping risk; energy and gold act as the main macro hedges while policymakers watch for any passthrough into inflation prints.",
+      "impact": "neutral",
+      "score": 0.12,
+      "timestamp": "2026-04-05T12:00:00.000Z"
+    },
+    {
+      "category": "Data",
+      "headline": "Heavy U.S. macro week after Ching Ming (6–10 Apr 2026, GMT+8)",
+      "summary": "China observes Ching Ming Mon 6 Apr. U.S. ISM services prices and PMI Mon evening; durable goods Tue; crude inventories Wed; 10-year auction and FOMC minutes early Thu; core PCE (MoM/YoY), Q4 GDP, and jobless claims Thu evening; 30-year auction early Fri; March CPI suite Fri evening.",
+      "impact": "positive",
+      "score": 0.2,
+      "timestamp": "2026-04-05T12:00:00.000Z"
+    },
+    {
+      "category": "Markets",
+      "headline": "Commodity tilt vs. soft 1-month equity tape",
+      "summary": "Most equity proxies are negative over one month while commodities and gold remain strong on longer horizons; bitcoin is an outlier to the upside on the month. Barbell views—hedges plus selective quality—fit the dispersion.",
+      "impact": "neutral",
+      "score": 0.08,
+      "timestamp": "2026-04-05T12:00:00.000Z"
+    }
+  ],
+  "drivers": [
+    {
+      "name": "Fed & oil-driven inflation",
+      "trend": "neutral",
+      "analysis": "The Fed is on hold with cuts still data-dependent. A sustained oil move can feed headline CPI and complicate the reaction function—core PCE and March CPI are key tests of whether markets keep pricing gradual easing.",
+      "confidence": 87
+    },
+    {
+      "name": "Gulf risk & commodities",
+      "trend": "negative",
+      "analysis": "Energy and gold leadership reflects geopolitical tail risk and physical tightness; freight and insurance often move before spot crude mean-reverts. De-escalation headlines can unwind part of the premium quickly.",
+      "confidence": 85
+    },
+    {
+      "name": "Equities & cross-region dispersion",
+      "trend": "neutral",
+      "analysis": "U.S. large caps have bounced within a still-soft one-month window; Europe and Asia show wide sector dispersion. Duration-heavy growth remains rate-sensitive; energy and defensives absorb part of the geopolitical bid.",
+      "confidence": 83
+    }
+  ],
+  "outlook": {
+    "shortTerm": "Selectively cautious with a commodity hedge sleeve. Trade the week around minutes, PCE, and CPI—not just headlines—while Gulf risk can whipsaw risk assets. Favor quality balance sheets, explicit duration limits, and liquid hedges over passive beta.",
+    "mediumTerm": "Balanced—Fed on hold near mid-3%; oil and geopolitics can delay or complicate the easing path. Cross-asset barbell (hedges + quality equities) fits until inflation and Gulf headlines stabilize.",
+    "longTerm": "Constructive but volatile—structural themes (AI capex, regional divergence) persist; episodic commodity and rates shocks from geopolitics require explicit risk budgeting.",
+    "keyRisk": "Escalation or disruption in the Gulf; oil feeding stickier inflation and delaying cuts; sharp de-escalation collapsing the energy premium; Asia and European equities lagging in a risk-off skew; liquidity gaps around holiday-thinned sessions."
+  },
+  "marketData": {
+    "01. symbol": "SPY",
+    "05. price": "0",
+    "09. change": "0",
+    "10. change percent": "0%"
+  },
+  "timestamp": "2026-04-05T12:00:00.000Z"
+}
